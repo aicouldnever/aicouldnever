@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋 I'm Anass Chadli</h1>
+<h1>Hi 👋 I'm Anass Chadli</h1>
 
 # 💫 About Me:
 I am a fourth-year computer engineering student at the National School of Applied Sciences of Marrakech, passionate about exploring the realms of coding, machine learning, and building robust applications.
