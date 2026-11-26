@@ -1,11 +1,11 @@
 <h1>Hi 👋 I'm Anass Chadli</h1>
 
 # 💫 About Me:
-I am a fourth-year computer engineering student at the National School of Applied Sciences of Marrakech, passionate about exploring the realms of coding, machine learning, and building robust applications.
+I am a final-year computer engineering student at the National School of Applied Sciences of Marrakech, passionate about exploring the realms of coding, machine learning, and building robust applications.
 
 ## 🚀 What I'm Up To
 
-- 🤖 Learning Machine Learning And Computer Vision
+- 🤖 Learning About Artificial Intelligence
 - 💻 Building Web Applications
 
 ## 🌐 Connect with me:
